@@ -35,6 +35,12 @@ describe('@sektek/js:eslint', function () {
     expect(result.generator).to.be.instanceOf(EslintGenerator);
   });
 
+  it('pins eslint to ^9.39.1 in the generated package.json', async function () {
+    const { fs } = await run({ language: 'javascript' });
+    const pkg = JSON.parse(fs.read('package.json'));
+    expect(pkg.devDependencies.eslint).to.equal('^9.39.1');
+  });
+
   it('composes the prettier generator', async function () {
     const { fs } = await run({ language: 'javascript' });
     expect(fs.exists('.prettierrc.js')).to.be.true;

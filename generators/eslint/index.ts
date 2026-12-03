@@ -40,7 +40,7 @@ export class EslintGenerator extends BaseGenerator<
   }
 
   async taskDefault() {
-    await this.addDevDependency('eslint');
+    await this.addDevDependency('eslint', '^9.39.1');
     await this.addDevDependency('@sektek/eslint-plugin');
   }
 
