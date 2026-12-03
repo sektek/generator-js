@@ -41,6 +41,9 @@ describe('@sektek/js:mocha', function () {
         .withOptions({ language: 'javascript' });
       const mocharc = fs.read('.mocharc.cjs');
       expect(mocharc).to.include("spec: ['**/*.spec.js']");
+      expect(mocharc).to.include(
+        "ignore: ['**/node_modules/**', '**/dist/**']",
+      );
       expect(mocharc).not.to.include('tsx/esm');
     });
 
@@ -70,6 +73,9 @@ describe('@sektek/js:mocha', function () {
         .withOptions({ language: 'typescript' });
       const mocharc = fs.read('.mocharc.cjs');
       expect(mocharc).to.include("spec: ['**/*.spec.ts']");
+      expect(mocharc).to.include(
+        "ignore: ['**/node_modules/**', '**/dist/**']",
+      );
       expect(mocharc).to.include("import: 'tsx/esm'");
     });
 
