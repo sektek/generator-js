@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.8](https://github.com/sektek/generator-js/compare/v0.17.7...v0.17.8) (2026-12-03)
+
+### Bug Fixes
+
+* **generator-js:** ignore node_modules and dist in generated .mocharc.cjs ([#37](https://github.com/sektek/generator-js/issues/37)) ([e0e7efa](https://github.com/sektek/generator-js/commit/e0e7efac98447404ea9d1036cf0f88a6382bb4fb))
+* **generator-js:** pin eslint to ^9 in generated packages ([#38](https://github.com/sektek/generator-js/issues/38)) ([d8c8e89](https://github.com/sektek/generator-js/commit/d8c8e890dd0d7342c9a3fe25a9c93f36e07c12ee))
+* **generator-js:** pin typescript to ^5 in generated packages ([#36](https://github.com/sektek/generator-js/issues/36)) ([7c7c625](https://github.com/sektek/generator-js/commit/7c7c62595c18e93ccf5359734aca9277ad47650f))
+
 ## [0.17.7](https://github.com/sektek/generator-js/compare/v0.17.6...v0.17.7) (2026-11-22)
 
 ### Bug Fixes
