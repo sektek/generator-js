@@ -59,7 +59,7 @@ export class TypescriptGenerator extends BaseGenerator<
 
   async taskDefault() {
     await this.addDependency('tslib');
-    await this.addDevDependency('typescript');
+    await this.addDevDependency('typescript', '^5.9.3');
     await this.addDevDependency('@types/node');
   }
 

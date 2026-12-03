@@ -40,6 +40,14 @@ describe('@sektek/js:typescript', function () {
     expect(fs.exists('index.spec.ts')).to.be.false;
   });
 
+  it('pins typescript to ^5.9.3 in the generated package.json', async function () {
+    const { fs } = await helper
+      .run(generator)
+      .withOptions({ language: 'typescript', testFramework: 'mocha' });
+    const pkg = JSON.parse(fs.read('package.json'));
+    expect(pkg.devDependencies.typescript).to.equal('^5.9.3');
+  });
+
   describe('tsconfig.json "types" by testFramework', function () {
     it('defaults to mocha + node when testFramework is unset', async function () {
       const { fs } = await helper
