@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.9](https://github.com/sektek/generator-js/compare/v0.17.8...v0.17.9) (2026-12-13)
+
+### Bug Fixes
+
+* **generator-js:** bump generator-base to pick up the workspace git composite ([#40](https://github.com/sektek/generator-js/issues/40)) ([35ad0db](https://github.com/sektek/generator-js/commit/35ad0db3192212beadb408ec947e30bd9b5aae19))
+
 ## [0.17.8](https://github.com/sektek/generator-js/compare/v0.17.7...v0.17.8) (2026-12-03)
 
 ### Bug Fixes
