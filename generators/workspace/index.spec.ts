@@ -12,7 +12,7 @@ const __dirname = dirname(__filename);
 const generator = join(__dirname, 'index.js');
 
 // WorkspaceGenerator's compose chain reaches two levels deep: workspace ->
-// @sektek/base:workspace -> editorconfig/gitconfig/readme/devcontainer, and
+// @sektek/base:workspace -> editorconfig/git/gitconfig/readme/devcontainer, and
 // workspace -> eslint -> prettier. The shared test helper has nothing
 // registered under any of these namespaces by default, so every namespace
 // actually reached anywhere in the chain must be registered by path.
@@ -27,14 +27,16 @@ const generatorBasePath = (name: string) =>
 const run = (options: Record<string, unknown> = { language: 'javascript' }) =>
   helper
     .run(generator)
-    .withOptions(options)
+    .withOptions({ gitInit: false, ...options })
     .withGenerators([
       [generatorBasePath('workspace'), { namespace: '@sektek/base:workspace' }],
       [
         generatorBasePath('editorconfig'),
         { namespace: '@sektek/base:editorconfig' },
       ],
+      [generatorBasePath('git'), { namespace: '@sektek/base:git' }],
       [generatorBasePath('gitconfig'), { namespace: '@sektek/base:gitconfig' }],
+      [generatorBasePath('github'), { namespace: '@sektek/base:github' }],
       [generatorBasePath('readme'), { namespace: '@sektek/base:readme' }],
       [generatorBasePath('license'), { namespace: '@sektek/base:license' }],
       [generatorBasePath('config'), { namespace: '@sektek/base:config' }],
