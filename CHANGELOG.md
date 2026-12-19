@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.17.10](https://github.com/sektek/generator-js/compare/v0.17.9...v0.17.10) (2026-12-19)
+
+### Bug Fixes
+
+* remove npmrc from workspace ([#41](https://github.com/sektek/generator-js/issues/41)) ([a98ad46](https://github.com/sektek/generator-js/commit/a98ad465c4fe48ee126f44265e8b1f8e440e8623))
+
 ## [0.17.9](https://github.com/sektek/generator-js/compare/v0.17.8...v0.17.9) (2026-12-13)
 
 ### Bug Fixes
