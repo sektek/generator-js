@@ -145,10 +145,9 @@ describe('@sektek/js:workspace', function () {
     expect(settings).to.include('"mochaExplorer.esmLoader": true');
   });
 
-  it('generates .mocharc.cjs and .npmrc', async function () {
+  it('generates .mocharc.cjs', async function () {
     const { fs } = await run();
     expect(fs.exists('.mocharc.cjs')).to.be.true;
-    expect(fs.exists('.npmrc')).to.be.true;
   });
 
   it('generates apps/libs/tools placeholder directories', async function () {

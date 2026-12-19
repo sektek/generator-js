@@ -23,7 +23,6 @@ const DEFAULT_FEATURES: Partial<BaseFeatures> = {
 
 const CONFIG_TEMPLATES = {
   'mocharc.cjs.ejs': '.mocharc.cjs',
-  'npmrc.ejs': '.npmrc',
 };
 
 const TS_TEMPLATES = {
